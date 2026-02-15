@@ -26,4 +26,4 @@
 
 **Google Colab Notebook Link:**
 
-https://colab.research.google.com/drive/1oJUTXcCqA9t44F32TTGxz7LPrLUMXDal?usp=sharing
+https://colab.research.google.com/github/saipai/llm_rag_SEC_fillings/blob/main/llm_rag.ipynb
