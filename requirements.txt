@@ -1,0 +1,10 @@
+langchain-ollama
+langchain-chroma
+langchain-core
+chromadb
+sentence-transformers
+unstructured[pdf]
+unstructured-inference
+pypdf
+pdfminer.six==20221105
+pi-heif
