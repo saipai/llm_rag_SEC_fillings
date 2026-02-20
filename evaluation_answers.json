@@ -7,24 +7,22 @@
   {
     "answer": "15,115,823,000 shares of common stock were issued and outstanding as of October 18, 2024.",
     "sources": [
-      "[\"Apple_10K_2024.pdf\", \" \", \"p. 2\"]"
+      "[\"Apple_10K_2024.pdf\", \" \", \"p. 2\"]",
+      "[\"Apple_10K_SEC.pdf\", \" \", \"p. 2\"]"
     ],
     "question_id": 2
   },
   {
-    "answer": "The total amount of term debt (current + non-current) reported by Apple as of September 28, 2024, is $97,341 + $85,750 = $183,091.",
+    "answer": "The total amount of term debt (current + non-current) reported by Apple as of September 28, 2024, is $97,341.",
     "sources": [
-      "[\"Apple_10K_2024.pdf\", \" \", \"p. 46\"]",
-      "[\"Apple_10K_2024.pdf\", \" \", \"p. 46\"]",
       "[\"Apple_10K_2024.pdf\", \" \", \"p. 46\"]"
     ],
     "question_id": 3
   },
   {
-    "answer": "The 10-K report for 2024 was signed and filed with the SEC on November 1, 2024.",
+    "answer": "The 10-K report for 2024 was signed and filed with the SEC on November 1, 2024",
     "sources": [
-      "[\"Apple_10K_2024.pdf\", \" \", \"p. 118\"]",
-      "[\"Apple_10K_2024.pdf\", \" \", \"p. 60\"]"
+      "[\"Apple_10K_2024.pdf\", \" \", \"p. 118\"]"
     ],
     "question_id": 4
   },
@@ -44,18 +42,17 @@
     "question_id": 7
   },
   {
-    "answer": "We are highly dependent on the services of Elon Musk, Technoking of Tesla and our Chief Executive Officer. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla. Mr. Musk also currently serves as Chief Executive Officer and Chief Technical Officer of Space Exploration Technologies Corp., a developer and manufacturer of space launch vehicles, Chairman and Chief Technical Officer of X Corp., a social media company, and is involved in other emerging technology ventures.",
+    "answer": "The primary reason Tesla states for being highly dependent on Elon Musk is that he does not devote his full time and attention to Tesla, despite spending significant time with the company and being highly active in its management.",
     "sources": [
       "[\"Tesla_10K_2023.pdf\", \" \", \"p. 21\"]"
     ],
     "question_id": 8
   },
   {
-    "answer": "Tesla currently produces and delivers the following types of vehicles: Model 3, Model Y, Model S, Model X, Cybertruck, and Tesla Semi.",
+    "answer": "Tesla currently produces and delivers five different consumer vehicles: the Model 3, Model Y, Model S, Model X, and Cybertruck. Additionally, they also manufacture a commercial electric vehicle, the Tesla Semi.",
     "sources": [
       "[\"Tesla_10K_2023.pdf\", \"Our Products and Services\", \"p. 5\"]",
-      "[\"Tesla_10K_2023.pdf\", \"Model Y\", \"p. 35\"]",
-      "[\"Tesla_10K_2023.pdf\", \"We are focused on growing our manufacturing capacity\", \"p. 35\"]"
+      "[\"Tesla_10K_SEC.pdf\", \"Our Products and Services\", \"p. 5\"]"
     ],
     "question_id": 9
   },
@@ -77,7 +74,7 @@
     "question_id": 12
   },
   {
-    "answer": "Not specified in the document.",
+    "answer": "This question cannot be answered based on the provided documents.",
     "sources": [],
     "question_id": 13
   }
