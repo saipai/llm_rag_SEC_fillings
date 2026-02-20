@@ -221,7 +221,7 @@ def create_ai_enhanced_summary(obj, llm_table, llm_image) -> str:
     Make it detailed and searchable - prioritize findability over brevity.
     """
     if obj['image_b64']:
-        prompt_text += "The content includes an image, so please analyze the visual content carefully and include insights in the summary."
+        prompt_text += "The content includes an image, analyze the visual content and include insights in the summary."
         messages = [
             {"role": "system", "content": prompt_text},
             {"role": "user", "content": [
@@ -251,7 +251,7 @@ def create_ai_enhanced_summary(obj, llm_table, llm_image) -> str:
         response = llm_image.invoke(messages)
 
     elif obj['table_payload']:
-        prompt_text += "The content includes a table, so please analyze the table carefully and include key data points and insights in the summary."
+        prompt_text += "The content includes a table, include key data points and insights in the summary."
         messages = [
             {"role": "system", "content": prompt_text},
             {"role": "user", "content": [
@@ -383,8 +383,8 @@ def build_child_documents(
 
             page_content = (                                # The text that will be embedded into the vector DB.
                 "TABLE DESCRIPTION:\n" + desc + "\n\n"       # Description first to maximize retrieval signal.
-                + "RAW TEXT:\n" + (table_payload or "N/A") + "\n\n" # raw HTM included.
                 + "CAPTION:\n" + (caption or "N/A") + "\n\n" # Caption included.
+                + "RAW TEXT:\n" + (table_payload or "N/A") + "\n\n" # raw HTM included.
                 + "CONTEXT BEFORE:\n" + before_context + "\n\n"  # Context helps retrieval for surrounding narrative.
                 + "CONTEXT AFTER:\n" + after_context
             )
