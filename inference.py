@@ -7,7 +7,6 @@ from langchain_core.documents import Document
 from sentence_transformers import CrossEncoder
 
 
-
 # --- Retrieve chunks, then fetch linked tables/figures via parent_chunk_id ----
 def fetch_linked_elements_for_chunk(db, chunk_id):
     # Returns the table/figure Documents whose metadata.parent_chunk_id == chunk_id
@@ -69,7 +68,7 @@ def build_context_pack(retrieved, max_chars_per_block=2500) -> str:
         )
         sid += 1
 
-        for el in r.get("linked", []):
+        for el in r.get("elements", []):
             emd = el.metadata or {}
             emd["section_title"] = md.get("section_title")
 
@@ -95,7 +94,7 @@ def rerank(query: str, docs, max_chars=2500):
     ranked = [d for _, d in sorted(zip(scores, docs), key=lambda x: x[0], reverse=True)]
     return ranked
 
-def answer_query_rag(question, k=5) -> str:
+def answer_query_rag(question, k=3) -> str:
     # load prompt from json file
     with open("rag_qa_system_prompt.json", "r") as f:
         data = json.load(f)
@@ -112,7 +111,7 @@ def answer_query_rag(question, k=5) -> str:
         collection_name="rag_pdfs" # Critical fix
     )
 
-    retrieved_candidates = retrieve_chunks_with_linked_elements(db, question, k=k*5)
+    retrieved_candidates = retrieve_chunks_with_linked_elements(db, question, k=k*20)
 
     retrieved = rerank(question, retrieved_candidates, max_chars=2500)[:k]
     
